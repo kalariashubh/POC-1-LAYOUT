@@ -1,0 +1,1260 @@
+{
+  "beams": [
+    {
+      "beam_id": "B51a",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51b",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51c",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51d",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51e",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51f",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51g",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51h",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51i",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51j",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51k",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51l",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51m",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51n",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51o",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B10",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "1-12T(TH)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51p",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51q",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51r",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51s",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51t",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B51u",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B54a",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B54b",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B54c",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B54d",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-16T(TH)",
+        "1-12T(TH)",
+        "2-12T(EX)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55a",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55b",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55c",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55d",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55f",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B55g",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(TH)",
+        "1-20T(TH)",
+        "1-12T(EX)",
+        "2-20T(EX)",
+        "1-16T(EX)",
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B56a",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-12T(TH)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B56b",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-12T(TH)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B57a",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B57b",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B57c",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B57d",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "2-16T(EX)",
+        "3-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B58a",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B58b",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B58c",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B58d",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "6-16T(TH)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T"
+        ],
+        "spacing": [
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59a",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59b",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59c",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59d",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59e",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59f",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59g",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59h",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B59i",
+      "size": {
+        "width": 350,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-20T(TH)",
+        "1-16T(TH)",
+        "2-12T(EX)",
+        "3-16T(EX)",
+        "2-16T(EX)"
+      ],
+      "stirrups": {
+        "dia": [
+          "2-8T",
+          "2-10T"
+        ],
+        "spacing": [
+          "150 C/C",
+          "100 C/C",
+          "200 C/C"
+        ]
+      }
+    }
+  ]
+}

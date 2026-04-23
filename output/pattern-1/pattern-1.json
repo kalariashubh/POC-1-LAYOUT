@@ -1,0 +1,920 @@
+{
+  "beams": [
+    {
+      "beam_id": "B1a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 750
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T16(E)",
+        "2-T10",
+        "3-T12(A)",
+        "2-T12(C)",
+        "3-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B1b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T16(E)",
+        "2-T10",
+        "3-T12(A)",
+        "2-T12(C)",
+        "3-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B2",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 750
+      },
+      "reinforcement": [
+        "3-T12(C)",
+        "2-T12(B)",
+        "3-T12(A)",
+        "2-T12(E)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B3a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(C)",
+        "2-T10",
+        "3-T12(A)",
+        "3-T12(X)",
+        "2-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B3b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(C)",
+        "2-T10",
+        "3-T12(A)",
+        "3-T12(X)",
+        "2-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B3c",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(C)",
+        "2-T10",
+        "3-T12(A)",
+        "3-T12(X)",
+        "2-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B5",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T12",
+        "3-T12"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B12",
+      "size": {
+        "width": 450,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T12",
+        "3-T12"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B4",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(C)",
+        "2-T10",
+        "2-T16(B)",
+        "3-T16(B)",
+        "3-T20(D)",
+        "3-T20(A)",
+        "3-T16(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8",
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C",
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B6a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(A)",
+        "2-T12(X)",
+        "2-T10",
+        "3-T12(B)",
+        "2-T12(Y)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B6b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(A)",
+        "2-T12(X)",
+        "2-T10",
+        "3-T12(B)",
+        "2-T12(Y)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B9a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(X)",
+        "2-T16(B)",
+        "2-T16(C)",
+        "2-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B9b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(X)",
+        "2-T16(B)",
+        "2-T16(C)",
+        "2-T12(D)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B8",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T16(D)",
+        "3-T16(A)",
+        "2-T12(C)",
+        "2-T10"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B11a",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B11b",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "LBK1",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "2-T12"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "LB1",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "2-T12"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B13a",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "3-T12(C)",
+        "2-T12(D)",
+        "3-T12(A)",
+        "2-T12(B)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B13b",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "3-T12(C)",
+        "2-T12(D)",
+        "3-T12(A)",
+        "2-T12(B)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B14a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(F)",
+        "2-T16(G)",
+        "3-T12(A)",
+        "2-T12(B)",
+        "3-T12(D)",
+        "2-T12(E)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T12",
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B14b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 450
+      },
+      "reinforcement": [
+        "3-T12(F)",
+        "2-T16(G)",
+        "3-T12(A)",
+        "2-T12(B)",
+        "3-T12(D)",
+        "2-T12(E)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T12",
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B14c",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(F)",
+        "2-T16(G)",
+        "3-T12(A)",
+        "2-T12(B)",
+        "3-T12(D)",
+        "2-T12(E)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T12",
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B15",
+      "size": {
+        "width": 230,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(B)",
+        "2-T16(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B16a",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "3-T12(A)",
+        "2-T12(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B16b",
+      "size": {
+        "width": null,
+        "depth": null,
+        "length": null
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "3-T12(A)",
+        "2-T12(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B17",
+      "size": {
+        "width": 230,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(B)",
+        "2-T16(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B18",
+      "size": {
+        "width": 230,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T20(B)",
+        "1-T16(X)",
+        "2-T25(C)",
+        "2-T10",
+        "3-T20(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T12"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B19",
+      "size": {
+        "width": 230,
+        "depth": null,
+        "length": 800
+      },
+      "reinforcement": [
+        "2-T12(B)",
+        "2-T10",
+        "2-T12(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "150 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B20a",
+      "size": {
+        "width": 230,
+        "depth": null,
+        "length": 800
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(D)",
+        "3-T12(A)",
+        "2-T12(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B21a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(C)",
+        "3-T12(A)",
+        "2-T12(X)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B21b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "2-T12(C)",
+        "3-T12(A)",
+        "2-T12(X)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B22a",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 750
+      },
+      "reinforcement": [
+        "3-T16(B)",
+        "2-T12(D)",
+        "3-T16(A)",
+        "2-T12(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B22b",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 750
+      },
+      "reinforcement": [
+        "3-T16(B)",
+        "2-T12(D)",
+        "3-T16(A)",
+        "2-T12(C)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B23",
+      "size": {
+        "width": 300,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T12(B)",
+        "3-T12(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B7a",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(B)",
+        "2-T16(C)",
+        "2-T16(X)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B7b",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(B)",
+        "2-T16(C)",
+        "2-T16(X)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "B7c",
+      "size": {
+        "width": 200,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "2-T16(A)",
+        "2-T16(B)",
+        "2-T16(C)",
+        "2-T16(X)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T10"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "BK1",
+      "size": {
+        "width": 750,
+        "depth": null,
+        "length": 100
+      },
+      "reinforcement": [
+        "2-T12(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "BK2",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 100
+      },
+      "reinforcement": [
+        "2-T12(B)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "BK3",
+      "size": {
+        "width": 600,
+        "depth": null,
+        "length": 230
+      },
+      "reinforcement": [
+        "2-T16(A)"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    },
+    {
+      "beam_id": "STB1",
+      "size": {
+        "width": 375,
+        "depth": null,
+        "length": 600
+      },
+      "reinforcement": [
+        "3-T20(A)",
+        "3-T20(B)",
+        "3-T10"
+      ],
+      "stirrups": {
+        "dia": [
+          "T8"
+        ],
+        "spacing": [
+          "100 C/C"
+        ]
+      }
+    }
+  ]
+}
